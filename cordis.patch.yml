@@ -1,0 +1,3 @@
+- insert:
+    - id: send-guard
+      name: '@local/send-guard'

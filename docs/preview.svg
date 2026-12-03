@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A confirmation card above the composer before a message is sent">
+  <rect x="210" y="102" width="260" height="50" rx="12" fill="#000000" opacity="0.07"/>
+  <rect x="208" y="96" width="264" height="50" rx="12" fill="#ffffff" stroke="#d5d7e0" stroke-width="1.5"/>
+  <circle cx="230" cy="121" r="5.5" fill="#d99a2b"/>
+  <rect x="244" y="114" width="92" height="9" rx="4.5" fill="#5c5f6d"/>
+  <rect x="244" y="129" width="66" height="6" rx="3" fill="#b6b9c6"/>
+  <rect x="392" y="111" width="34" height="21" rx="7" fill="#6f5be8"/>
+  <path d="M402 121.5 l4 4 8 -8" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="432" y="111" width="26" height="21" rx="7" fill="#eceef4" stroke="#d5d7e0" stroke-width="1.2"/>
+  <rect x="208" y="146" width="150" height="2.5" rx="1.25" fill="#6f5be8" opacity="0.75"/>
+
+  <rect x="140" y="168" width="360" height="96" rx="16" fill="#edeef2" stroke="#c9cbd6" stroke-width="1.5"/>
+  <rect x="164" y="190" width="222" height="11" rx="5.5" fill="#c2c5d1"/>
+  <rect x="164" y="212" width="150" height="11" rx="5.5" fill="#c2c5d1"/>
+  <rect x="164" y="234" width="96" height="8" rx="4" fill="#d8dae3"/>
+  <circle cx="456" cy="216" r="17" fill="#6f5be8"/>
+  <path d="M456 225 v-16 m-6 6 l6 -6 6 6" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="512" y="196" width="58" height="46" rx="9" fill="#ffffff" stroke="#c9cbd6" stroke-width="1.5"/>
+  <path d="M528 210 h18 v13 M541 218 l5 5 -5 5" fill="none" stroke="#4a4d5a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

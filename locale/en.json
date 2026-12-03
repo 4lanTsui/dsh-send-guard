@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Send confirmation",
+    "description": "Asks before Enter sends a message. The first Enter on a non-empty draft opens a confirmation card above the composer instead of sending: press Enter again to send, or press Esc, keep typing, or click Cancel to keep editing. Shift+Enter still inserts a newline, Ctrl+Enter (Cmd+Enter on macOS) sends immediately, and Enter still picks the highlighted row of an open / or @ menu. While a confirmation is open, Enter is held for about four seconds.",
+    "detail": "docs/DETAIL.md"
+  }
+}

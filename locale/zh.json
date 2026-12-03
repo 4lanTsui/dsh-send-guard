@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "发送二次确认",
+    "description": "在按 Enter 发送消息之前先确认一次。输入框中按第一次 Enter 不会发送，而是在输入框上方弹出确认条：再按一次 Enter 才发送；按 Esc、继续打字或点击「取消」都会回到编辑状态。Shift+Enter 仍然换行，Ctrl+Enter（macOS 为 Cmd+Enter）可以直接发送，`/` 或 `@` 菜单打开时 Enter 仍然用于选中当前高亮项。确认条保留约四秒后自动取消。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
