@@ -1,8 +1,26 @@
 {
-  "name": "@local/send-guard",
+  "name": "dsh-send-guard",
   "version": "1.1.0",
-  "private": true,
   "type": "module",
+  "description": "Double-Enter send guard for DeepSeek Harness: the first Enter only arms the composer, the second one sends.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "composer",
+    "enter"
+  ],
+  "license": "MIT",
+  "author": "4lanTsui",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/4lanTsui/dsh-send-guard.git"
+  },
+  "homepage": "https://github.com/4lanTsui/dsh-send-guard#readme",
+  "bugs": {
+    "url": "https://github.com/4lanTsui/dsh-send-guard/issues"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -15,7 +33,9 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
-    "icon.svg"
+    "icon.svg",
+    "LICENSE",
+    "README.md"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },

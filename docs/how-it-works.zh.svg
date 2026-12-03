@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="示意图：第一次按 Enter 只弹出确认条，第二次按 Enter 才发送">
+  <rect x="0.75" y="0.75" width="998.5" height="298.5" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+
+  <!-- 步骤 1 -->
+  <circle cx="52" cy="38" r="12" fill="#6f5be8"/>
+  <text x="52" y="43" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">1</text>
+  <text x="72" y="43" font-size="14" font-weight="600" fill="#1f2328" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">正常输入</text>
+
+  <rect x="40" y="56" width="290" height="84" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="56" y="82" font-size="12" fill="#1f2328" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">帮我把这个函数的边界</text>
+  <text x="56" y="102" font-size="12" fill="#1f2328" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">条件补一下，还没写完……</text>
+  <rect x="56" y="110" width="1.5" height="15" fill="#6f5be8"/>
+  <text x="40" y="232" font-size="12" fill="#59636e" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">草稿还在输入，光标在这里</text>
+
+  <!-- 箭头 1 -->
+  <path d="M338 98 l8 7 -8 7" fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 步骤 2 -->
+  <circle cx="380" cy="38" r="12" fill="#6f5be8"/>
+  <text x="380" y="43" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">2</text>
+  <text x="400" y="43" font-size="14" font-weight="600" fill="#1f2328" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">第一次 Enter</text>
+
+  <rect x="355" y="56" width="290" height="54" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="371" y="80" font-size="12" fill="#1f2328" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">帮我把这个函数的边界条件补…</text>
+  <text x="371" y="98" font-size="11" fill="#59636e" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">（草稿原样保留，不会多出空行）</text>
+
+  <rect x="355" y="118" width="290" height="62" rx="12" fill="#ffffff" stroke="#6f5be8" stroke-width="1.5"/>
+  <circle cx="372" cy="139" r="5" fill="#d99a2b"/>
+  <text x="386" y="136" font-size="12" font-weight="700" fill="#1f2328" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">确认发送这条消息？</text>
+  <text x="386" y="153" font-size="11" fill="#59636e" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">再按一次 Enter 发送 · Esc 取消</text>
+  <rect x="386" y="158" width="90" height="3" rx="1.5" fill="#6f5be8" opacity="0.75"/>
+  <rect x="558" y="128" width="40" height="22" rx="7" fill="#ffffff" stroke="#6f5be8" stroke-width="1.5"/>
+  <text x="578" y="143" font-size="11" font-weight="600" fill="#6f5be8" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">发送</text>
+  <text x="614" y="143" font-size="11" fill="#59636e" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">取消</text>
+  <text x="355" y="232" font-size="12" fill="#59636e" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">只「上膛」：不发送，也不插入换行</text>
+
+  <!-- 箭头 2 -->
+  <path d="M652 98 l8 7 -8 7" fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 步骤 3 -->
+  <circle cx="694" cy="38" r="12" fill="#6f5be8"/>
+  <text x="694" y="43" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">3</text>
+  <text x="714" y="43" font-size="14" font-weight="600" fill="#1f2328" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">再按一次 Enter</text>
+
+  <rect x="744" y="56" width="216" height="34" rx="10" fill="#eef0ff" stroke="#dcdcf7" stroke-width="1.2"/>
+  <text x="760" y="78" font-size="12" fill="#1f2328" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">帮我把这个函数的边界条件…</text>
+
+  <rect x="670" y="100" width="290" height="80" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="686" y="130" font-size="12" fill="#8b949e" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">发消息或创建任务…</text>
+  <circle cx="944" cy="158" r="14" fill="#6f5be8"/>
+  <path d="M944 166 v-15 m-5 5 l5 -5 5 5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="670" y="232" font-size="12" fill="#59636e" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">真正发出，确认条收起，输入框清空</text>
+
+  <line x1="40" y1="252" x2="960" y2="252" stroke="#eaeef2" stroke-width="1.5"/>
+  <text x="40" y="277" font-size="12" fill="#59636e" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">Shift+Enter 换行　·　Ctrl/Cmd+Enter 直接发送　·　Esc 取消确认　·　继续打字也会取消</text>
+</svg>
