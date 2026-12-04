@@ -8,10 +8,10 @@
 写长 prompt、贴完代码顺手敲回车、中文输入法选词时按到了回车——DSH 默认会立刻把没写完的内容发出去，而且没有撤回。DSH 唯一的 composer 设置（「Enter 行为」）只决定 Agent 忙碌时 Enter 是排队还是插话，**和误发无关**。
 
 ```bash
-dsh plugin --profile desktop add https://github.com/4lanTsui/dsh-send-guard/releases/download/v1.1.0/dsh-send-guard-1.1.0.tgz
+dsh plugin --profile desktop add dsh-send-guard
 ```
 
-（桌面版用户也可以直接：**插件 → 添加插件 → 粘贴同一个地址**。详细步骤和离线安装见 [安装](#安装)。）
+（桌面版最省事：**插件 → 添加插件 → 粘贴 `dsh-send-guard`**。国内网络在弹窗右上角把安装源切成「中国大陆镜像源」会快很多。）
 
 ![示意图：第一次 Enter 只弹出确认条，第二次 Enter 才发送](docs/how-it-works.zh.svg)
 
@@ -42,35 +42,31 @@ dsh plugin --profile desktop add https://github.com/4lanTsui/dsh-send-guard/rele
 
 插件是纯 Web 客户端包，不跑安装脚本、不联网、不读会话内容。
 
-### 方式一：一行命令（推荐）
+### 方式一：装包名（推荐）
 
-不需要下载仓库，直接把一条地址丢给 DSH 就行：
+打开 DSH → 左侧 **插件** → 右上 **添加插件** → 粘贴包名：
 
-```bash
-dsh plugin --profile <profile> add https://github.com/4lanTsui/dsh-send-guard/releases/download/v1.1.0/dsh-send-guard-1.1.0.tgz
+```
+dsh-send-guard
 ```
 
-把 `<profile>` 换成你的 profile 名（桌面版一般是 `desktop`）。
+→ 检查通过后点安装。国内网络建议在弹窗右上角把安装源切成 **中国大陆镜像源**（走 `registry.npmmirror.com`），比直连快很多。
 
-不用命令行的话：打开 DSH → 左侧 **插件** → 右上 **添加插件** → 把**同一个地址**粘进输入框。
-
-### 方式二：本地目录
-
-1. 下载本仓库：**Code → Download ZIP**，解压。
-2. **插件 → 添加插件 → 粘贴** `link:D:\你的路径\send-guard`（指向含 `package.json` 的那一层）。
-3. 列表里出现 **发送二次确认** 并自动启用；没反应就按 `Ctrl+R` 刷新。
-
-### 方式三：从 npm 装（已发布到 npm 后可用）
+### 方式二：命令行
 
 ```bash
 dsh plugin --profile <profile> add dsh-send-guard
 ```
 
-或者在 **插件 → 添加插件** 里粘贴 `dsh-send-guard`。
+把 `<profile>` 换成你的 profile 名（桌面版一般是 `desktop`）。
 
-### 方式四：直接从 GitHub 装（本机需装有 `git`）
+### 方式三：备用装法（不依赖 npm）
 
-**插件 → 添加插件 → 粘贴** `github:<用户名>/dsh-send-guard`。
+- **本地目录**：下载本仓库（Code → Download ZIP）解压，然后 **插件 → 添加插件 → 粘贴** `link:D:\你的路径\send-guard`（指向含 `package.json` 的那一层）。
+- **GitHub Release 的 tgz**（GitHub 可达时）：`https://github.com/4lanTsui/dsh-send-guard/releases/download/v1.1.0/dsh-send-guard-1.1.0.tgz`
+- **直接从 GitHub 装**（本机需装有 `git`）：**插件 → 添加插件 → 粘贴** `github:4lanTsui/dsh-send-guard`。
+
+装好后列表里会出现 **发送二次确认** 并自动启用；如果当前窗口没反应，按 `Ctrl+R` 刷新一次。
 
 > DSH 桌面版和浏览器版用的是同一套 Web UI，装好后两边都生效。
 
@@ -189,18 +185,21 @@ DSH sends on a plain `Enter` and has no confirmation step. Its only composer set
 **Install** — pick one:
 
 ```bash
-# 1. one line, straight from this repository's release
-dsh plugin --profile <profile> add https://github.com/4lanTsui/dsh-send-guard/releases/download/v1.1.0/dsh-send-guard-1.1.0.tgz
+# 1. one line, from npm
+dsh plugin --profile <profile> add dsh-send-guard
 ```
 
 ```text
-2. Plugins → Add plugin → paste the same URL
+2. Plugins → Add plugin → paste:  dsh-send-guard
+   (pick the China mainland mirror as the source when GitHub/npm is slow)
 3. local checkout:                link:D:\path\to\send-guard
-4. from npm (once published):     dsh plugin --profile <profile> add dsh-send-guard
-5. straight from GitHub (git):     github:<owner>/dsh-send-guard
+4. GitHub release tarball:        .../releases/download/v1.1.0/dsh-send-guard-1.1.0.tgz
+5. straight from GitHub (git):     github:4lanTsui/dsh-send-guard
 ```
 
 Reload the window (`Ctrl+R`) if the plugin does not appear.
+
+Published as [`dsh-send-guard` on npm](https://www.npmjs.com/package/dsh-send-guard).
 
 **Fail-safe:** the guard resolves the composer's submit control before blocking anything. If the anchors or the button are missing or disabled, it stands down and `Enter` stays native; the first stand-down is logged once. Check the live state with `__DSH_SEND_GUARD__.state()` in the page console.
 
